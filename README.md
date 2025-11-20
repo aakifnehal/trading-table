@@ -3,7 +3,7 @@
 Real-time trading dashboard interface built with Next.js and Tailwind CSS.
 
 <div align="center">
-  <img src="/image.png" alt="Dashboard Preview" width="100%" />
+  <img src="public/image.png" alt="Dashboard Preview" width="100%" />
 </div>
 
 ## Stack
